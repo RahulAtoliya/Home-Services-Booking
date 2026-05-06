@@ -1,0 +1,53 @@
+{
+  "settings/global": {
+    "currency": "INR",
+    "taxPercent": 0,
+    "serviceRadiusKm": 12,
+    "timeSlots": ["09:00 AM", "11:00 AM", "02:00 PM", "04:00 PM", "06:00 PM"],
+    "cancellationRules": "Customers can cancel pending bookings before admin confirmation."
+  },
+  "categories/floor-cleaning": {
+    "name": "Floor Cleaning",
+    "iconName": "cleaning_services",
+    "isActive": true,
+    "sortOrder": 1
+  },
+  "categories/deep-cleaning": {
+    "name": "Deep Cleaning",
+    "iconName": "home_repair_service",
+    "isActive": true,
+    "sortOrder": 2
+  },
+  "categories/bathroom-cleaning": {
+    "name": "Bathroom Cleaning",
+    "iconName": "bathroom",
+    "isActive": true,
+    "sortOrder": 3
+  },
+  "services/bathroom-cleaning-basic": {
+    "categoryId": "bathroom-cleaning",
+    "name": "Bathroom Cleaning",
+    "description": "Tile, fixture, drain, mirror, and floor sanitation with professional-grade cleaning supplies.",
+    "pricingType": "flat",
+    "flatPrice": 999,
+    "pricePerSqFt": 0,
+    "durationMinutes": 90,
+    "isActive": true,
+    "isPopular": true,
+    "imageUrl": "",
+    "terms": "Remove personal items before service. Heavy stain removal may require inspection."
+  },
+  "services/floor-cleaning-area": {
+    "categoryId": "floor-cleaning",
+    "name": "Floor Cleaning",
+    "description": "Machine-assisted sweeping, mopping, stain treatment, and finishing for residential floors.",
+    "pricingType": "area",
+    "flatPrice": 0,
+    "pricePerSqFt": 5,
+    "durationMinutes": 120,
+    "isActive": true,
+    "isPopular": true,
+    "imageUrl": "",
+    "terms": "Enter carpet-free floor area in sq.ft for accurate pricing."
+  }
+}

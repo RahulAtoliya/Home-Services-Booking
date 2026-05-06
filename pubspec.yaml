@@ -1,0 +1,39 @@
+name: cleanhome_services
+description: Premium cross-platform housekeeping service booking system with Flutter and Firebase.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cached_network_image: ^3.4.1
+  cloud_firestore: ^5.6.1
+  cupertino_icons: ^1.0.8
+  firebase_auth: ^5.4.0
+  firebase_core: ^3.10.0
+  firebase_messaging: ^15.2.0
+  firebase_storage: ^12.4.0
+  fl_chart: ^0.70.2
+  flutter_animate: ^4.5.2
+  flutter_riverpod: ^2.6.1
+  geolocator: ^13.0.2
+  go_router: ^14.6.3
+  google_fonts: ^6.2.1
+  image_picker: ^1.1.2
+  intl: ^0.20.1
+  shimmer: ^3.0.0
+  url_launcher: ^6.3.1
+  uuid: ^4.5.1
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
