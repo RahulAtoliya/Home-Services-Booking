@@ -10,7 +10,6 @@ class DefaultFirebaseOptions {
     const authDomain = String.fromEnvironment('FIREBASE_AUTH_DOMAIN');
     const storageBucket = String.fromEnvironment('FIREBASE_STORAGE_BUCKET');
     const androidAppId = String.fromEnvironment('FIREBASE_ANDROID_APP_ID');
-    const iosBundleId = String.fromEnvironment('FIREBASE_IOS_BUNDLE_ID');
 
     if (projectId.isEmpty || apiKey.isEmpty || messagingSenderId.isEmpty) {
       throw StateError(
@@ -36,7 +35,6 @@ class DefaultFirebaseOptions {
       projectId: projectId,
       authDomain: kIsWeb ? authDomain : null,
       storageBucket: storageBucket,
-      iosBundleId: iosBundleId,
     );
   }
 }

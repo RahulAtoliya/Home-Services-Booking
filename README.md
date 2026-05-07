@@ -1,11 +1,11 @@
 # CleanHome Services
 
-Premium cross-platform housekeeping booking system built with Flutter, Riverpod, Firebase Auth, Firestore, Storage, FCM, and Firebase Hosting.
+Premium Android and web housekeeping booking system built with Flutter, Riverpod, Firebase Auth, Firestore, Storage, FCM, and Firebase Hosting.
 
 ## What Is Included
 
-- Flutter customer app for Android and iOS.
-- Flutter Web admin panel in the same codebase under `/admin`.
+- Flutter customer app for Android.
+- Flutter web admin/customer app in the same codebase, including `/admin`.
 - Email/password auth, mobile OTP auth scaffolding, registration, forgot password, and persistent Firebase sessions.
 - Customer profile, default GPS location, Google Maps URL generation, and profile image upload.
 - Service discovery, service details, flat pricing, area-based pricing, booking review, and realtime booking history.
@@ -16,10 +16,10 @@ Premium cross-platform housekeeping booking system built with Flutter, Riverpod,
 
 1. Install Flutter and Firebase CLI.
 
-2. Generate platform runners in this folder:
+2. Generate Android and web runners in this folder:
 
    ```bash
-   flutter create .
+   flutter create --platforms=android,web .
    ```
 
 3. Install packages:
@@ -52,10 +52,10 @@ Premium cross-platform housekeeping booking system built with Flutter, Riverpod,
 
 ## Run
 
-Customer mobile:
+Android app:
 
 ```bash
-flutter run
+flutter run -d android
 ```
 
 Web admin/customer:
@@ -155,7 +155,7 @@ firebase deploy --only functions
 ## Production Notes
 
 - Restrict Google Maps API keys by platform and domain.
-- Add Apple/Android notification credentials in Firebase Console.
+- Add Android notification credentials in Firebase Console.
 - Add composite indexes shown in `firestore.indexes.json`.
 - Use App Check before launch.
 - Extend `settings/global` for tax, service radius, cancellation policy, and time slots.
